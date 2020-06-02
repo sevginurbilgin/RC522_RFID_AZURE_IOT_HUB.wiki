@@ -22,4 +22,9 @@ IoT Hub, hem cihazdan buluta hem de buluttan cihaza iletişimi destekler.
 ## AZURE Portal Dokümantasyonu
 [https://docs.microsoft.com/tr-tr/azure/iot-hub/iot-hub-create-through-portal](https://docs.microsoft.com/tr-tr/azure/iot-hub/iot-hub-create-through-portal)
 
+[Azure Dokümantasyon Pdf'i](https://opdhsblobprod01.blob.core.windows.net/contents/4a6d75bb3af747de838e6ccc97c5d978/46d35c838b3af48194718078fdcee8f2?sv=2018-03-28&sr=b&si=ReadPolicy&sig=MWAkHpJT7UpW1r%2BPH1I77oi4gSdnfKIix%2FgX1e2PqV4%3D&st=2020-06-02T21%3A37%3A05Z&se=2020-06-03T21%3A47%3A05Z)
+
+
+***
+
 
